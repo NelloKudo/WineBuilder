@@ -108,7 +108,7 @@ _osu_settings() {
     fi
 
     BUILD_NAME="wine-osu"
-    RELEASE_VERSION="1"
+    RELEASE_VERSION="2"
     PATCHSET="remote:winello-v12.0-$RELEASE_VERSION"
     USE_TKG="false"
 
@@ -750,8 +750,8 @@ main() {
         tools/make_specfiles
     }
 
-    # chmod +x tools/make_makefiles
-    # tools/make_makefiles
+    chmod +x tools/make_makefiles
+    tools/make_makefiles
 
     autoreconf -fiv
     # Build and package
